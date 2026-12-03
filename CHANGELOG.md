@@ -1,5 +1,12 @@
 # Shadow Fighter — changelog
 
+## v2.0.6 — flying ice dragon
+
+- Made the ice dragon hover above the ground with smooth vertical bobbing.
+- Added animated wings and a subtle icy shadow beneath the dragon.
+- Preserved the dragon's existing movement toward the player and its ice projectile attack.
+- Verified all 9 inline JavaScript blocks parse successfully.
+
 ## v2.0.5 — melee enemies attack in both directions
 
 - Made the visual melee swing arc render on both the left and right sides of an enemy.
